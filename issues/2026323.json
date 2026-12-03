@@ -1,0 +1,22 @@
+{
+  "packageVersion": 1,
+  "game": "fc3d",
+  "previousLatestIssue": "2026322",
+  "latestIssue": "2026323",
+  "drawCount": 1,
+  "draws": [
+    {
+      "issue": "2026323",
+      "drawNumber": "683",
+      "digits": [
+        6,
+        8,
+        3
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-03T16:04:31.148Z",
+  "sourceLabel": "福彩3D开奖公开同步",
+  "payloadHash": "3d563016166fbe7cb54e2dd5af0b79ed1350a2cfcef978efd0341fa430998aff",
+  "signature": "6121412f1501de130331aa6f21aea999db7eb1e2c5b93703865276ac629ca65a346018e176954762c32ade38e48f30e27cf1fd4b0c03df3b9b0a09bdfc87490a"
+}
