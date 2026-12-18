@@ -1,9 +1,11 @@
 {
   "pass": true,
-  "version": "0.1.17",
-  "versionCode": 117,
-  "commit": "080bfe6655f9ad15d6f8c36831a22a776f276798",
-  "publishedAt": "2026-10-30T20:52:53+08:00",
+  "version": "0.1.18",
+  "yanshuVersion": "1.5.3",
+  "previousIndexVerified": true,
+  "versionCode": 118,
+  "commit": "99e892229217613d2207087eb8d5f441e1fab925",
+  "publishedAt": "2026-12-18T21:46:13+08:00",
   "platforms": [
     "android",
     "ios",
@@ -14,27 +16,27 @@
   "packages": [
     {
       "platform": "windows",
-      "path": "packages/0.1.17/windows.json",
-      "sha256": "ca1b0bcd465d4a7f80643447e276008667f6fdaa94c87d4b7c2c90c7b9124d6a",
-      "bytes": 4317933
+      "path": "packages/0.1.18/windows.json",
+      "sha256": "a52078c82ed9899b9f6eba5c3de584eb5327496662b866ea14d100e49332923d",
+      "bytes": 4743965
     },
     {
       "platform": "macos",
-      "path": "packages/0.1.17/macos.json",
-      "sha256": "ca1b0bcd465d4a7f80643447e276008667f6fdaa94c87d4b7c2c90c7b9124d6a",
-      "bytes": 4317933
+      "path": "packages/0.1.18/macos.json",
+      "sha256": "a52078c82ed9899b9f6eba5c3de584eb5327496662b866ea14d100e49332923d",
+      "bytes": 4743965
     },
     {
       "platform": "ios",
-      "path": "packages/0.1.17/ios.json",
-      "sha256": "48ef2c992af151ab5e15efb7857ad16733b654ae46d03b33116daea5ec8f21d9",
-      "bytes": 4345121
+      "path": "packages/0.1.18/ios.json",
+      "sha256": "022321414a223eb939723fbfc445ecb8108953942560e42eb9d2dc245075439c",
+      "bytes": 4771121
     },
     {
       "platform": "android",
-      "path": "packages/0.1.17/android.json",
-      "sha256": "48ef2c992af151ab5e15efb7857ad16733b654ae46d03b33116daea5ec8f21d9",
-      "bytes": 4345121
+      "path": "packages/0.1.18/android.json",
+      "sha256": "022321414a223eb939723fbfc445ecb8108953942560e42eb9d2dc245075439c",
+      "bytes": 4771121
     }
   ],
   "privateKeyStoredInArtifact": false,
